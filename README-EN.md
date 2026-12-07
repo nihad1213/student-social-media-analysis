@@ -15,7 +15,7 @@ targets, so we analyse each one separately and then compare the findings. Origin
 
 | | |
 |---|---|
-| Source | Mendeley Data, DOI 10.17632/zv45t3hx2r.1 (Ahmmed and Ahmed, 2025) |
+| Source | Mendeley Data, DOI 10.17632/zv45t3hx2r.1 |
 | Data | `Social_Media_Impact_OnStudents.csv`: 1501 rows, 19 columns |
 | Documentation | `Description of Variable .docx`, `Questionaries.docx` |
 | Content | Students in Dhaka, Bangladesh. Time on social media, use during study, focus, procrastination, notifications, multitasking and similar habits, all answered on a scale (Rarely to Always, Not at all to Significantly) |
@@ -74,7 +74,3 @@ data/
 ├── interim/      cleaned data (generated)
 └── processed/    model-ready data (generated)
 ```
-
-## Status
-
-Data layout is ready. Cleaning, analysis and modelling are next. Docker setup is planned after that.
