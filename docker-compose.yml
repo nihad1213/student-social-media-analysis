@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    image: social-media-academic-impact:dev
+    volumes:
+      - ./data:/app/data
