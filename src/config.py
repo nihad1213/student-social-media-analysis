@@ -1,3 +1,6 @@
+"""Project paths and dataset locations.
+"""
+
 import os
 from pathlib import Path
 
