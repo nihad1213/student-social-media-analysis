@@ -14,3 +14,6 @@ DHAKA_CSV = RAW_DIR / "dhaka_productivity_survey" / "Social_Media_Impact_OnStude
 
 ODDEA_XLSX = RAW_DIR / "oddea_gpa_survey" / "Data_.xlsx"
 ODDEA_SHEET = "Form Responses 1"
+
+DHAKA_CLEAN_CSV = INTERIM_DIR / "dhaka_clean.csv"
+ODDEA_CLEAN_CSV = INTERIM_DIR / "oddea_clean.csv"
