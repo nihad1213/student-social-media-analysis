@@ -13,8 +13,8 @@ import pandas as pd
 
 matplotlib.use("Agg")
 
-from src import config, reporting
-from src.encoding import encode_oddea
+from src import config, reporting  # noqa: E402
+from src.encoding import encode_oddea  # noqa: E402
 
 AREA = "oddea"
 save_table = partial(reporting.save_table, area=AREA)
@@ -25,13 +25,13 @@ _APP_NAMES = {
     "tiktok": "TikTok", "youtube": "YouTube", "whatsapp": "WhatsApp", "wechat": "WeChat",
     "linkedin": "LinkedIn", "x": "X", "qq": "QQ", "qzone": "Qzone", "xiaohongshu": "Xiaohongshu",
     "teams": "Teams", "imo": "imo",
-}
+}  # fmt: skip
 
 TIME_NAMES = {
     "time_early_morning": "6-9 AM", "time_late_morning": "9 AM-12 PM", "time_early_afternoon": "12-3 PM",
     "time_late_afternoon": "3-6 PM", "time_evening": "5-9 PM", "time_late_night": "9 PM-12 AM",
     "time_after_midnight": "12-6 AM",
-}
+}  # fmt: skip
 
 DEVICE_NAMES = {"device_smartphone": "Smartphone", "device_tablet": "Tablet", "device_laptop": "Laptop", "device_desktop": "Desktop"}
 
@@ -39,7 +39,7 @@ NICE = {
     "usage": "Daily usage time", "n_apps": "Number of apps", "n_time_slots": "Number of time slots",
     "n_devices": "Number of devices", "age": "Age", "family": "Family status", "year": "Year of study",
     "is_female": "Female", "is_myanmar": "Home country: Myanmar",
-}
+}  # fmt: skip
 
 
 def app_name(column: str) -> str:

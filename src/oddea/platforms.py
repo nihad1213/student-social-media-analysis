@@ -23,7 +23,7 @@ from src.stats_utils import (
     stratified_permutation_p,
 )
 
-MIN_GROUP = 10
+MIN_GROUP = 10  # skip apps with fewer than this many users or non-users
 
 
 def platform_table(df: pd.DataFrame) -> pd.DataFrame:
