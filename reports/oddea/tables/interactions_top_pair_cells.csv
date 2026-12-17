@@ -1,0 +1,5 @@
+a,a_value,b,b_value,n,mean_gpa_band,pct_above_350,pct_below_300
+Heavy use (5+ hours a day),0,Many apps (above median),0,37,1.1891891891891893,37.83783783783784,18.91891891891892
+Heavy use (5+ hours a day),0,Many apps (above median),1,24,1.7083333333333333,79.16666666666666,8.333333333333332
+Heavy use (5+ hours a day),1,Many apps (above median),0,57,1.3508771929824561,50.877192982456144,15.789473684210526
+Heavy use (5+ hours a day),1,Many apps (above median),1,40,1.4,55.00000000000001,15.0
