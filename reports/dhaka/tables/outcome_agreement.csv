@@ -1,0 +1,12 @@
+metric,value
+spearman,0.5567119725415081
+spearman_ci_lo,0.4749739338117654
+spearman_ci_hi,0.6298401785992105
+weighted_kappa,0.5245459921593816
+same_level_pct,46.883468834688344
+within_one_level_pct,90.2439024390244
+pct_high_academic,49.59349593495935
+pct_high_productivity,60.43360433604336
+only_academic,29.0
+only_productivity,69.0
+mcnemar_p,6.572240952992274e-05
