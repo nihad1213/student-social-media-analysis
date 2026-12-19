@@ -28,7 +28,7 @@ from src.plots import AXIS, BLUE, GREY, GRID, INK_2, ORANGE, SURFACE, _title
 from src.stats_utils import spearman_bootstrap_ci
 
 N_SIM = 2000
-TOP = 9  # copy counts of TOP or more are shown together
+TOP = 9
 
 
 def fit_truncated_poisson(copies: np.ndarray) -> tuple[float, float]:

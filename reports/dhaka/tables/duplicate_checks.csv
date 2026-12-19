@@ -1,0 +1,12 @@
+metric,value
+adjacent_copies,4.0
+adjacent_random_mean,3.934
+median_gap,183.0
+median_gap_random_mean,189.996
+median_gap_random_p05,180.0
+median_gap_random_p95,201.0
+chi2,7.278497739999379
+p,0.4107946026986507
+sim_median,6.418848500478449
+lambda,3.966804061956765
+estimated_original_students,376.12142588762475
