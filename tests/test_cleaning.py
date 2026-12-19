@@ -1,4 +1,4 @@
-"""Tests for src/cleaning.py using small hand-made DataFrames"""
+"""Tests for src/cleaning.py using small hand-made DataFrames (no real data files needed)."""
 
 import pandas as pd
 import pytest
@@ -12,7 +12,11 @@ from src.cleaning import (
     clean_oddea,
 )
 
+# ---------------------------------------------------------------------------
 # Dhaka
+# ---------------------------------------------------------------------------
+
+
 def make_dhaka() -> pd.DataFrame:
     return pd.DataFrame(
         {
@@ -20,7 +24,7 @@ def make_dhaka() -> pd.DataFrame:
             "UsageLimitation": [
                 "Often",
                 "Rarely",
-                "Rarely",
+                "Rarely",  # exact duplicate of the row above
                 "Q15. How often do you try to limit social media usage during study sessions?",
                 None,
                 "Always",
@@ -48,6 +52,7 @@ def test_dhaka_drops_missing_rows():
 
 def test_dhaka_drops_duplicates():
     out = clean_dhaka(make_dhaka())
+    # 6 rows - 1 question row - 1 missing row - 1 duplicate = 3
     assert len(out) == 3
     assert not out.duplicated().any()
 
@@ -69,12 +74,16 @@ def test_dhaka_resets_index():
     assert out.index.tolist() == list(range(len(out)))
 
 
+# ---------------------------------------------------------------------------
 # ODDEA
+# ---------------------------------------------------------------------------
+
+
 def make_oddea(n: int = 4) -> pd.DataFrame:
     """A small frame with the same column names as the real ODDEA sheet."""
     data = {
-        "Consent to take part in research": ["Yes, Consent"] * n,
-        "Major": ["International Business"] * n,
+        "Consent to take part in research": ["Yes, Consent"] * n,  # constant
+        "Major": ["International Business"] * n,  # constant
         "Current Year of Study": ["1st Year", "2nd Year", "3rd Year", "4th Year"][:n],
         "Latest GPA": ["Above 3.50", "3.00 - 3.50", "Below 3.00", "Above 3.50"][:n],
         "Home Countries": ["Myanmar", "Bangladesh ", "Bangladesh", "China"][:n],
@@ -84,10 +93,11 @@ def make_oddea(n: int = 4) -> pd.DataFrame:
         "How much time do you spend on social media on average per day?": (["3 - 4 hours", "5 - 6 hours"] * 2)[:n],
     }
     for text_col in _ODDEA_REDUNDANT_TEXT:
+        # Different per row (like the real data), so only the explicit drop can remove them
         data[text_col] = [f"answer {j}" for j in range(n)]
 
     for i, app in enumerate(_ODDEA_APPS):
-        data[app] = [0] * n if app == "Likee" else [(i + j) % 2 for j in range(n)]
+        data[app] = [0] * n if app == "Likee" else [(i + j) % 2 for j in range(n)]  # Likee is constant
     for i, dev in enumerate(_ODDEA_DEVICES):
         data[dev] = [(i + j) % 2 for j in range(n)]
     for i, prefix in enumerate(_ODDEA_TIME_OF_DAY):
@@ -118,6 +128,7 @@ def test_oddea_normalises_text_values():
     out = clean_oddea(make_oddea())
     assert out["age_group"].tolist() == ["18-20", "21-23", "24 And Above", "21-23"]
     assert out["gpa_band"].tolist() == ["Above 3.50", "3.00-3.50", "Below 3.00", "Above 3.50"]
+    # "Bangladesh " and "Bangladesh" are the same country after stripping
     assert out["home_country"].value_counts()["Bangladesh"] == 2
 
 
