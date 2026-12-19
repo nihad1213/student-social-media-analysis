@@ -1,0 +1,7 @@
+outcome,predictor,effect_size,null_95th_pct,boot_upper_95,kruskal_p
+AcademicImpact,Most used platform (8 groups),0.01120324946041915,0.03842996170939379,0.054736292896295426,0.7655301233904801
+AcademicImpact,Daily hours (spearman rho squared),0.09618264841376925,,,
+AcademicImpact,Habit index (spearman rho squared),0.48260063047359203,,,
+ProductivityImpact,Most used platform (8 groups),0.02227344580295385,0.038510488169835634,0.07315311215496764,0.31557532714254344
+ProductivityImpact,Daily hours (spearman rho squared),0.0919292335801778,,,
+ProductivityImpact,Habit index (spearman rho squared),0.46336945583896977,,,

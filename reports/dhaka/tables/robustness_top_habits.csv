@@ -1,0 +1,12 @@
+habit,label,pct_first,pct_top3
+StudyDelay,Delays starting to study,62.3,92.3
+TimeLost,Loses track of study time,17.7,73.7
+Procrastination,Procrastinates because of it,13.0,64.2
+CourseworkDistraction,Distracts from coursework,3.1,21.6
+CheckingDuringStudy,Checks it in class / while studying,1.4,18.1
+Multitasking,Multitasks with it,0.9,13.8
+FocusReduction,Reduces concentration,1.2,8.5
+BreakFrequency,Takes study breaks for it,0.4,3.2
+TimeManagementDifficulty,Time-management difficulty,0.0,2.8
+NotificationDisruption,Notifications interrupt focus,0.0,1.8
+UsageDuringStudy,Uses social media while studying,0.0,0.0
